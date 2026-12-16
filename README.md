@@ -3,7 +3,7 @@
 ##
 **About me:**
 - 👩‍💻 I'm a Software Engineer at [Caju](https://www.caju.com.br/), working on mobile, BFFs and credit products
-- 🎓 Student Software Engineer at [Estácio de Sá](https://estacio.br/cursos/graduacao/engenharia-de-software)
+- 🎓 Bachelor's in Software Engineering from [Estácio de Sá](https://estacio.br/cursos/graduacao/engenharia-de-software)
 - 🎓 Starting a Bachelor's in Computer Science at [IFS – Campus Itabaiana](https://www.ifs.edu.br/)
 - 💬 Learning Facilitator at [Reprograma](https://reprograma.com.br)
 
